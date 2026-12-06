@@ -1,4 +1,4 @@
-# 🍽️ Receitas do Mundo
+# Receitas do Mundo
 
 Aplicativo mobile em **React Native (Expo)** para explorar receitas do mundo todo, ver ingredientes e modo de preparo e salvar favoritas na nuvem.
 
@@ -6,7 +6,7 @@ Trabalho da disciplina **Desenvolvimento Mobile** — Análise e Desenvolvimento
 
 **Autor:** Jean de Almeida Brito 
 
-## 📱 Telas
+## Telas
 
 | Login | Dashboard | Detalhes | Informações |
 |---|---|---|---|
@@ -18,7 +18,7 @@ Trabalho da disciplina **Desenvolvimento Mobile** — Análise e Desenvolvimento
 
 ---
 
-## 📋 Relatório
+## Relatório
 
 ### Objetivo
 Desenvolver um app com componentes funcionais e Hooks, navegação Stack + Drawer, consumo de API pública e uso do Firebase (Authentication e Firestore) para persistir os dados do usuário.
@@ -87,7 +87,7 @@ users/{uid}/history/{mealId}    → { idMeal, strMeal, strMealThumb, viewedAt }
 
 ---
 
-## 📁 Estrutura de pastas
+## Estrutura de pastas
 
 ```
 /src
@@ -104,7 +104,7 @@ firestore.rules
 
 ---
 
-## 🚀 Como executar
+## Como executar
 
 ### Pré-requisitos
 - [Node.js](https://nodejs.org/) LTS
@@ -133,7 +133,7 @@ Escaneie o QR Code com o Expo Go (Android) ou com a câmera (iOS).
 
 ---
 
-## 🧪 Roteiro de teste
+## Roteiro de teste
 1. Crie uma conta na tela de **Cadastro** → o app entra direto no Dashboard.
 2. Troque de categoria e faça uma busca (ex.: `pasta`) → aparece o carregamento e depois a lista.
 3. Toque em uma receita → tela de **Detalhes**; toque no coração para favoritar.
