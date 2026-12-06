@@ -10,11 +10,11 @@ Trabalho da disciplina **Desenvolvimento Mobile** — Análise e Desenvolvimento
 
 | Login | Dashboard | Detalhes | Informações |
 |---|---|---|---|
-| ![](prints/login.png) | ![](prints/dashboard.png) | ![](prints/detalhes.png) | ![](prints/informacoes.png) |
+| ![](prints/login.jpg) | ![](prints/dashboard.jpg) | ![](prints/detalhes.jpg) | ![](prints/informacoes.jpg) |
 
 | Drawer | Favoritos | Perfil |
 |---|---|---|
-| ![](prints/drawer.png) | ![](prints/favoritos.png) | ![](prints/perfil.png) |
+| ![](prints/drawer.jpg) | ![](prints/favoritos.jpg) | ![](prints/perfil.jpg) |
 
 ---
 
