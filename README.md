@@ -118,18 +118,23 @@ npm install
 ```
 
 ### 2. Configurar o Firebase
+O projeto já vem configurado com o Firebase do autor, então basta rodar o app.
+Para usar um Firebase próprio:
+
 1. Acesse o [Console do Firebase](https://console.firebase.google.com/) e crie um projeto.
 2. Em **Authentication → Método de login**, ative **E-mail/senha**.
 3. Em **Firestore Database**, crie o banco de dados.
 4. Em **Firestore → Regras**, cole o conteúdo do arquivo `firestore.rules` e publique.
 5. Em **Configurações do projeto → Seus apps**, adicione um app **Web** (`</>`) e copie o objeto `firebaseConfig`.
-6. Cole esses valores no arquivo `firebaseConfig.js`, substituindo os campos `SUA_API_KEY`, `SEU_PROJETO` etc.
+6. Cole esses valores no arquivo `firebaseConfig.js`, no lugar dos valores atuais.
 
 ### 3. Rodar
 ```bash
 npx expo start
 ```
 Escaneie o QR Code com o Expo Go (Android) ou com a câmera (iOS).
+
+Se o celular não conectar (rede diferente ou firewall), use `npx expo start --tunnel`.
 
 ---
 
